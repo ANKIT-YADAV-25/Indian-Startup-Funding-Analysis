@@ -126,6 +126,4 @@ Startup_Funding_Analysis.ipynb
 - Data Visualization
 - Business Insights
 
-## Python Code
-
 [View Complete Python Code](./startup%20funding%20round%20(1).ipynb)
