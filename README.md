@@ -118,7 +118,7 @@ This project demonstrates the use of Python for real-world data analysis.
 
 Through data cleaning, exploratory analysis, and visualization, the project helps understand startup funding patterns and investment activities in India.
 
-**Skills Demonstrated:**
+Startup_Funding_Analysis.ipynb
 
 - Data Cleaning
 - Data Manipulation
