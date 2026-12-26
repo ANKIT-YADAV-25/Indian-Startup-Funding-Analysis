@@ -44,7 +44,9 @@ The following analyses were performed:
 
 Click below to explore the complete Jupyter Notebook, including Python code, data cleaning steps, analysis, and visualizations.
 
-[**View Complete Python Code & Analysis**](./startup%20funding%20round%20(13).ipynb)
+## Python Code
+
+[**View Complete Python Code & Analysis**](./startup%20funding%20round%20(1).ipynb)
 
 ## Conclusion
 
