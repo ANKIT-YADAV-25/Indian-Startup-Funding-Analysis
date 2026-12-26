@@ -46,7 +46,9 @@ Click below to explore the complete Jupyter Notebook, including Python code, dat
 
 ## Python Code
 
-[**View Complete Python Code & Analysis**](./startup%20funding%20round%20(1).ipynb)
+## Python Code
+
+[**View Complete Python Code & Analysis**](./startup%20funding%20round%20.ipynb)
 
 ## Conclusion
 
